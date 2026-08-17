@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+.app.light {
+  background-color: white;
+  color: black;
+}
+
+.app.dark {
+  background-color: #222;
+  color: white;
+}
+
+.app.dark button {
+  background: #444;
+  color: white;
+  border: 1px solid #888;
+}
+
+.app.light button {
+  background: white;
+  color: black;
+  border: 1px solid #999;
+}
+
+button {
+  padding: 10px 18px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+}
+
+h1 {
+  text-align: center;
+}
+
+h2,
+h3 {
+  margin-top: 20px;
+}
